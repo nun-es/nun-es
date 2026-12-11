@@ -15,6 +15,7 @@ Hi! I'm **Igor**, a developer from **Crato, Ceará, Brazil** 🇧🇷
 - 🎓 Graduated in **Systems Analysis and Development (ADS)** in 2026.
 - 💼 I work on **point-of-sale (PDV) systems** with Flutter and Java/Kotlin, where I helped build a **3,500+ test** suite.
 - ☕ Focused on **Java & Spring back-end**.
+- 📚 Currently learning: software architecture, messaging and cloud deploy for Java back-end.
 - 🎮 In my free time: video games, Valorant and chess.
 - 🇺🇸 Learning English every day.
 
@@ -22,13 +23,21 @@ Hi! I'm **Igor**, a developer from **Crato, Ceará, Brazil** 🇧🇷
 
 ## 🛠️ Tech Stack
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+**Main**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**Also worked with**
+
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -39,6 +48,7 @@ Hi! I'm **Igor**, a developer from **Crato, Ceará, Brazil** 🇧🇷
 
 | Project | Description |
 |---|---|
+| ⭐ [**OpsPilot**](https://github.com/nun-es/opspilot-api) + [**Front**](https://github.com/nun-es/opspilot-front) | Multi-tenant support ticket platform with SLA policies and AI triage (RAG with pgvector). Java 21, Spring Boot, RabbitMQ, Amazon SQS, Testcontainers |
 | [**Chess Nemesis**](https://github.com/nun-es/chess-nemesis) | Chess trainer: imports Chess.com games, analyzes them with Stockfish and explains mistakes with AI |
 | [**Minha Feira**](https://github.com/nun-es/fairplus) | Offline-first Android app for grocery lists, built for my mom |
 | [**EOS**](https://github.com/nun-es/eos) | Generates Spring Boot boilerplate so you can focus on features |
