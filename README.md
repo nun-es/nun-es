@@ -8,7 +8,7 @@
 
 ## 👋 About me
 
-<img align="right" height="120" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" alt="Pikachu" />
+<img align="right" height="120" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" alt="Gengar" />
 
 Hi! I'm **Igor**, a developer from **Crato, Ceará, Brazil** 🇧🇷
 
@@ -51,7 +51,6 @@ Hi! I'm **Igor**, a developer from **Crato, Ceará, Brazil** 🇧🇷
 
 <div align="center">
   <img height="70" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif" alt="Charizard" />
-  <img height="70" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" alt="Gengar" />
   <img height="70" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/149.gif" alt="Dragonite" />
   <img height="70" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/448.gif" alt="Lucario" />
   <img height="70" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/133.gif" alt="Eevee" />
