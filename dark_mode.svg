@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'Courier New',monospace" width="1120px" height="480px" font-size="16px">
+<style>
+@font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; -webkit-size-adjust: 109%; size-adjust: 109%; }
+.key {fill: #ffa657;}
+.value {fill: #a5d6ff;}
+.cc {fill: #616e7f;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="1120px" height="480px" fill="#161b22" rx="15"/>
+<text x="15" y="30" fill="#c9d1d9" class="ascii">
+<tspan x="15" y="30">                ^:i|!;:&quot;</tspan>
+<tspan x="15" y="50">             ,!|||ii!|!^,`&quot;j</tspan>
+<tspan x="15" y="70">            i::&quot;&quot;&quot;^,^,^:&quot;^`;!,</tspan>
+<tspan x="15" y="90">           !&quot;^&quot;&quot;;il;!!|:&#x27;&#x27;&#x27;&#x27;&quot;::</tspan>
+<tspan x="15" y="110">           &quot;&#x27;&#x27;.:@@MbHMMggpki&#x27;.&quot;</tspan>
+<tspan x="15" y="130">           ^..|M@HbH%@@@@@@@w ,</tspan>
+<tspan x="15" y="150">           p|,@@pki|k%@%wjlln:</tspan>
+<tspan x="15" y="170">          |@nn@@Hbmnb@@bj|lkp;</tspan>
+<tspan x="15" y="190">           b@@@@@@@@@@@@%MM%p</tspan>
+<tspan x="15" y="210">            lM@@@M%@pbbp@@@@j</tspan>
+<tspan x="15" y="230">             l@@@pnbppnpgb%p</tspan>
+<tspan x="15" y="250">             m%%@@@@Hpbbbgg</tspan>
+<tspan x="15" y="270">             H@gpb%@@@@@gwi</tspan>
+<tspan x="15" y="290">            !@@@Hk!::;||wH</tspan>
+<tspan x="15" y="310">        ij;jM@@@@@Hnklp%@b!</tspan>
+<tspan x="15" y="330">    :!ij!&quot;,^lM@@@@@@@@@@@Mk&#x27;&#x27;`^&quot;^^^</tspan>
+<tspan x="15" y="350">!iii|;;!:!:,^&quot;!kg%@@@@@@%p, ..&#x27;`^&quot;&quot;,::,</tspan>
+<tspan x="15" y="370">!|!;|!::::,,:,^&#x27;&#x27;^,;|i!:^.....&#x27;&#x27;&#x27;^^^&quot;,;;:</tspan>
+<tspan x="15" y="390">^&quot;:;&quot;,:,:::,,,,&quot;^^&#x27;.....&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;``^`^^&quot;:,;|,</tspan>
+<tspan x="15" y="410">,``&quot;!,&quot;:&quot;:!;;::&quot;&quot;&quot;^``&#x27;&#x27;`&#x27;&#x27;&#x27;`````````^,&quot;`^:,;</tspan>
+<tspan x="15" y="430">,,^&#x27;^,^,&quot;^:!!;:,&quot;&quot;&quot;^````&#x27;`````````&#x27;`&quot;&quot;`.^`,:;^</tspan>
+</text>
+<text x="490" y="30" fill="#c9d1d9">
+<tspan x="490" y="30"><tspan class="cc">igor@nunes -------------------------------------------------</tspan></tspan>
+<tspan x="490" y="50"><tspan class="cc">. </tspan><tspan class="key">OS</tspan><tspan class="cc">:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">Windows, Linux (WSL), Android</tspan></tspan>
+<tspan x="490" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan class="cc">:</tspan><tspan class="cc"> ...................... </tspan><tspan class="value">2 years, 9 months, 16 days</tspan></tspan>
+<tspan x="490" y="90"><tspan class="cc">. </tspan><tspan class="key">Host</tspan><tspan class="cc">:</tspan><tspan class="cc"> .............................. </tspan><tspan class="value">Crato, Ceara, Brasil</tspan></tspan>
+<tspan x="490" y="110"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan><tspan class="cc">:</tspan><tspan class="cc"> .............................. </tspan><tspan class="value">Back-end Developer</tspan></tspan>
+<tspan x="490" y="130"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan><tspan class="cc">:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">IntelliJ IDEA, VS Code</tspan></tspan>
+<tspan x="490" y="150"><tspan class="cc">. </tspan></tspan>
+<tspan x="490" y="170"><tspan class="cc">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="cc">:</tspan><tspan class="cc"> .......... </tspan><tspan class="value">Java, Kotlin, Dart, PHP</tspan></tspan>
+<tspan x="490" y="190"><tspan class="cc">. </tspan><tspan class="key">Languages.Computer</tspan><tspan class="cc">:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">SQL, HTML, CSS, YAML</tspan></tspan>
+<tspan x="490" y="210"><tspan class="cc">. </tspan><tspan class="key">Languages.Real</tspan><tspan class="cc">:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">Portuguese, English (loading)</tspan></tspan>
+<tspan x="490" y="230"><tspan class="cc">. </tspan></tspan>
+<tspan x="490" y="250"><tspan class="cc">. </tspan><tspan class="key">Hobbies.Board</tspan><tspan class="cc">:</tspan><tspan class="cc"> .............. </tspan><tspan class="value">Chess (losing to Stockfish)</tspan></tspan>
+<tspan x="490" y="270"><tspan class="cc">. </tspan><tspan class="key">Hobbies.Games</tspan><tspan class="cc">:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">Valorant (one more match)</tspan></tspan>
+<tspan x="490" y="290"><tspan class="cc">. </tspan></tspan>
+<tspan x="490" y="310"><tspan class="cc">- Contact --------------------------------------------------</tspan></tspan>
+<tspan x="490" y="330"><tspan class="cc">. </tspan><tspan class="key">Email</tspan><tspan class="cc">:</tspan><tspan class="cc"> ............................ </tspan><tspan class="value">igornunesle@gmail.com</tspan></tspan>
+<tspan x="490" y="350"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="cc">:</tspan><tspan class="cc"> .................................... </tspan><tspan class="value">igorn-unes</tspan></tspan>
+<tspan x="490" y="370"><tspan class="cc">. </tspan><tspan class="key">Portfolio</tspan><tspan class="cc">:</tspan><tspan class="cc"> .................... </tspan><tspan class="value">portfolio-cm5v.vercel.app</tspan></tspan>
+<tspan x="490" y="390"><tspan class="cc">. </tspan></tspan>
+<tspan x="490" y="410"><tspan class="cc">- GitHub Stats ---------------------------------------------</tspan></tspan>
+<tspan x="490" y="430"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan><tspan class="cc">:</tspan><tspan class="cc"> ... </tspan><tspan class="value">12 {Contributed: 11}</tspan><tspan class="cc"> | </tspan><tspan class="key">Stars</tspan><tspan class="cc">:</tspan><tspan class="cc"> .............. </tspan><tspan class="value">0</tspan></tspan>
+<tspan x="490" y="450"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan><tspan class="cc">:</tspan><tspan class="cc"> .................. </tspan><tspan class="value">112</tspan><tspan class="cc"> | </tspan><tspan class="key">Followers</tspan><tspan class="cc">:</tspan><tspan class="cc"> ......... </tspan><tspan class="value">29</tspan></tspan>
+</text>
+</svg>

@@ -1,10 +1,9 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1f6feb&height=120&section=header&text=Igor%20Nunes&fontColor=ffffff&fontSize=40&fontAlignY=35"/>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&color=FFFFFF&size=24&center=true&vCenter=true&width=700&lines=Back-end+Developer+%E2%98%95+Java+%26+Spring;Chess+player+%E2%99%9F%EF%B8%8F+still+losing+to+Stockfish;Fresh+ADS+graduate+%F0%9F%8E%93;Writing+tests+so+prod+doesn't+checkmate+me)](https://git.io/typing-svg)
-
-</div>
+<a href="https://github.com/nun-es/nun-es/blob/main/today.py">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+    <img alt="Igor Nunes' profile card: ASCII portrait with neofetch-style info and GitHub stats" src="light_mode.svg">
+  </picture>
+</a>
 
 ## ♟️ The Opening
 
